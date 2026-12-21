@@ -1,9 +1,9 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 guardCore = "4.4.0"
-netty = "4.2.21.Final"
+netty = "4.2.22.Final"
 spotless = "8.12.0"
 detekt = "1.23.8"
 
