@@ -1,9 +1,10 @@
 [versions]
 kotlin = "2.4.21"
 coroutines = "1.11.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 guardCore = "4.4.0"
-netty = "4.2.21.Final"
+netty = "4.2.22.Final"
+reactor = "3.8.10"
 spotless = "8.12.0"
 detekt = "1.23.8"
 
@@ -12,6 +13,7 @@ kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 guard-core = { module = "com.guard-core:guard-core", version.ref = "guardCore" }
 netty-bom = { module = "io.netty:netty-bom", version.ref = "netty" }
+reactor-core = { module = "io.projectreactor:reactor-core", version.ref = "reactor" }
 ktor-server-core = { module = "io.ktor:ktor-server-core", version.ref = "ktor" }
 ktor-server-test-host = { module = "io.ktor:ktor-server-test-host", version.ref = "ktor" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
