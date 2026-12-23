@@ -44,6 +44,7 @@ dependencies {
   // facade only; no security logic lives here.
   api(libs.guard.core)
   implementation(platform(libs.netty.bom))
+  constraints { implementation(libs.reactor.core) { because("Lettuce pulls in reactor-core 3.6, which has open advisories and no fixed release before 3.8.7") } }
 
   testImplementation(libs.ktor.server.test.host)
   testImplementation(libs.kotlin.test)
